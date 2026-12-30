@@ -41,4 +41,4 @@ if __name__ == "__main__":
     message = greet("Learner")
     print(message)
     print("You just ran your first Python script successfully.")
-    print("Congratulations Amrit! 🎉")
+    print("Congratulations! Ankit for installing GIT🎉")
